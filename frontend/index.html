@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Professional Password Strength Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="ambient-embers" id="ambient-embers" aria-hidden="true"></div>
+
+    <main class="container">
+
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+
+        <!-- LEFT PANEL -->
+
+        <section class="left-panel">
+
+            <div class="logo-area">
+
+                <h1>Password Strength Analyzer</h1>
+
+                <p>Your Digital Fortress Starts Here</p>
+
+            </div>
+
+            <!-- PASSWORD -->
+
+            <div class="password-box">
+
+                <label for="password" class="sr-only">Enter your password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password..."
+                    autocomplete="off"
+                    spellcheck="false">
+
+                <button
+                    id="toggle-password"
+                    type="button"
+                    title="Show / hide password"
+                    aria-label="Show password"
+                    aria-pressed="false">
+                </button>
+
+            </div>
+
+            <!-- LIVE CRITERIA -->
+
+            <div class="criteria-row" id="criteria-row">
+
+                <span class="chip" data-rule="len">8+ Characters</span>
+
+                <span class="chip" data-rule="upper">Uppercase</span>
+
+                <span class="chip" data-rule="lower">Lowercase</span>
+
+                <span class="chip" data-rule="number">Number</span>
+
+                <span class="chip" data-rule="symbol">Symbol</span>
+
+            </div>
+
+            <!-- ANALYZE -->
+
+            <button
+                id="analyze-btn"
+                type="button"
+                aria-label="Analyze Fortress">
+
+                <span class="btn-status" id="btn-status">Analyzing Fortress...</span>
+
+            </button>
+
+            <!-- RESULT -->
+
+            <div class="result-box" id="result-box">
+
+                <h2>Security Level</h2>
+
+                <h3 id="strength-level">
+
+                    Waiting...
+
+                </h3>
+
+                <div class="meter" id="meter" aria-hidden="true">
+
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+                    <span class="seg"></span>
+
+                </div>
+
+                <p id="message">
+
+                    Press Analyze Fortress to begin.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+
+        <section class="right-panel">
+
+            <div class="shield-container" id="shield-container">
+
+                <div class="aura" id="aura"></div>
+
+                <div class="shockwave" id="shockwave"></div>
+
+                <div class="particles" id="particles"></div>
+
+                <img
+                    id="shield-image"
+                    src="../assets/shields/wooden.png"
+                    alt="Shield reflecting current password strength">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
